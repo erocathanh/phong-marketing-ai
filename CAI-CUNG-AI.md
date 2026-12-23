@@ -18,7 +18,7 @@ Chỗ đặt là `~/phong-marketing-ai`.
    mv ~/phong-marketing-ai ~/phong-marketing-ai-cu-$(date +%y%m%d-%H%M)
    ```
 2. Lấy bộ marketing bằng một trong hai cách:
-   - Đang có gói bài tập của lớp: giải nén `bai-tap-4-phong-marketing/phong-marketing-ai.zip` vào thư mục nhà, được `~/phong-marketing-ai`. Rồi chạy `git -C ~/phong-marketing-ai init -q`: thiếu lệnh này thì ba dòng kiểm cuối báo «HỎNG».
+   - Đang có gói bài tập của lớp: giải nén `bai-tap-4-phong-marketing/phong-marketing-ai.zip` vào thư mục nhà, được `~/phong-marketing-ai`. Còn thư mục cũ cùng tên thì làm xong mục 1 đã, không giải nén đè. Rồi chạy `git -C ~/phong-marketing-ai init -q`: thiếu lệnh này thì ba dòng kiểm cuối báo «HỎNG».
    - Không có gói: `git clone https://github.com/erocathanh/phong-marketing-ai.git ~/phong-marketing-ai`
 3. Đọc `~/phong-marketing-ai/README.md` để biết bộ gồm gì.
 
@@ -32,7 +32,7 @@ Chỗ đặt là `~/phong-marketing-ai`.
 - Có dòng «BỎ QUA»: máy đã có thứ khác trùng tên. Báo tên đó cho người học, không ghi đè.
 - Có dòng «HỎNG»: đọc README, sửa phần máy rồi chạy lại. Không sửa tệp của bộ, không sửa bài kiểm. Cùng một lỗi hai lần thì dừng, đưa người học nguyên văn dòng lỗi.
 
-Chưa thấy đủ hai dòng kết luận thì chưa nói «xong».
+Đủ 7 skill, 8 ghế và dòng `KẾT QUẢ: 13/13 đạt — bộ cài sẵn sàng` thì mới nói «xong».
 
 ## Bước 4. Chưa nối Trang Facebook
 
@@ -49,7 +49,7 @@ Phiên đang mở chưa thấy 8 ghế và 7 skill vừa cài, nên việc thậ
    - `prompt`: «Đọc `~/phong-marketing-ai/CAI-CUNG-AI.md`, làm tiếp từ Bước 6 cùng người học.»
    - `background`: người học là ai, bán gì, đã cài xong tới bước nào, tên gọi tắt không dấu
 2. App báo mở được rồi mới nói với người học: «Phiên «Phòng marketing AI · Bài tập 4» nằm ở cột bên trái, anh chị bấm vào đó để làm tiếp.» Rồi dừng ở phiên này.
-3. Máy không có công cụ đó, hay app báo lỗi: nói thật là em không tự mở được, rồi nhờ người học bấm New session, chọn thư mục `opc-business-harness`, dán câu này: «Đọc ~/phong-marketing-ai/CAI-CUNG-AI.md, làm tiếp từ Bước 6 cùng tôi.»
+3. Máy không có công cụ đó, app báo lỗi, hay người học nói không thấy phiên mới: nói thật là em chưa mở được, rồi nhờ người học bấm New session, chọn thư mục `opc-business-harness`, dán câu này: «Đọc ~/phong-marketing-ai/CAI-CUNG-AI.md, làm tiếp từ Bước 6 cùng tôi.»
 
 ## Bước 6. Kiểm ở phiên mới
 
@@ -72,4 +72,4 @@ Phiên đang mở chưa thấy 8 ghế và 7 skill vừa cài, nên việc thậ
 
 1. Ghi `CAC-DU-AN/DU-AN-01/DANG-LAM/phong-marketing-ai_<tên gọi tắt>.md`, tên không dấu, ví dụ `phong-marketing-ai_Hoa.md`. Tệp có năm dòng: ngày cài, dòng `KẾT QUẢ`, số ghế và số skill, việc đã giao, câu chê và phần đã sửa. Bỏ tên và số điện thoại của khách. Đã có tệp cùng tên thì giữ nguyên tệp cũ, ghi tệp mới vào thư mục `nop-lan-02` cạnh đó.
 2. In đường dẫn đầy đủ, rồi chạy `open -R "<đường dẫn tệp>"` để cửa sổ Finder hiện đúng tệp đó.
-3. Học viên khoá nộp tệp và hai ảnh ở https://nop-bai.aiboss.vn/nop/opc-bt/3 (bài này ở đó mang số 3).
+3. Học viên khoá nộp tệp và hai ảnh ở https://nop-bai.aiboss.vn/nop/opc-bt/3 (trang mở ra ghi «Bài tập 4»).
