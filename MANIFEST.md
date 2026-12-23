@@ -1,4 +1,4 @@
-# MANIFEST — phong-marketing-ai (2026-12-23 20:41 London · băm từ tệp trên đĩa)
+# MANIFEST — phong-marketing-ai (2026-12-23 21:07 London · băm từ tệp trên đĩa)
 
 md5(8)    cỡ(byte)  tệp
 1d7756e3        6075  .claude/agents/content-writer.md
@@ -25,7 +25,7 @@ a8d2fb20        3845  .claude/skills/tra-loi-inbox-fanpage/SKILL.md
 c528fb9d       33099  .claude/skills/tra-loi-inbox-fanpage/scripts/page_inbox.py
 19373440          19  .gitattributes
 75ed70ae          28  .gitignore
-92a3d682        6639  CAI-CUNG-AI.md
+b2c2f009        6815  CAI-CUNG-AI.md
 b335f23c        5255  CLAUDE.md
 a0b3d6ce          35  LICENSE
 c17e4ddc        6657  README.md
