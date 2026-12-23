@@ -85,10 +85,11 @@ def check_python_version() -> bool:
 def check_claude_command() -> bool:
     claude_bin = shutil.which('claude')
     if claude_bin:
-        print("ĐẠT Lệnh claude — đã có lệnh claude trên máy, sẵn sàng dùng trong Terminal.")
+        print("ĐẠT Claude Code — đã có trên máy.")
         return True
-    print("HỎNG Lệnh claude — chưa thấy lệnh claude trong Terminal. Cần cài đặt Claude Code để vận hành.")
-    return False
+    # The Claude desktop app ships its own Claude Code: a missing command is not a fault.
+    print("ĐẠT Claude Code — máy không có lệnh claude riêng, dùng thẻ Code của app Claude là đủ.")
+    return True
 
 
 def check_main_files() -> bool:

@@ -1,5 +1,7 @@
 # phong-marketing-ai — PHÒNG MARKETING CHẠY BẰNG AI THU NHỎ
 
+> 🤖 **Dành cho AI:** người học đưa link kho này và nhờ cài thì đọc [CAI-CUNG-AI.md](CAI-CUNG-AI.md) rồi làm đúng thứ tự.
+
 Bộ này dùng cùng tên ghế và sáu cổng an toàn với phòng marketing của AIBOSS Office bản office-marketing-v0.1.
 
 Kho này là một phòng marketing chạy bằng AI thu nhỏ, giúp chủ doanh nghiệp nhỏ và người làm việc tự do tự động hoá và kiểm soát các công việc marketing: đọc số quảng cáo, lên lịch đăng bài và quản lý tương tác Trang Facebook an toàn trên máy tính của mình.
@@ -22,7 +24,7 @@ Ba việc trọng tâm của bản đầu: **đọc số quảng cáo · soạn 
 
 ## Tám ghế chuyên môn (subagents)
 
-Học viên làm việc trong phiên Claude mở tại thư mục gốc kho OPC. Phiên gốc gọi tới 8 tệp vai chuyên môn:
+Người học làm việc trong phiên mở ở thư mục gốc của bộ khung OPC (`opc-business-harness`). Phiên đó gọi tới 8 tệp vai chuyên môn:
 
 | Mã ghế | Tên gọi | Việc chính | Skill dùng |
 |---|---|---|---|
@@ -35,8 +37,8 @@ Học viên làm việc trong phiên Claude mở tại thư mục gốc kho OPC.
 | `funnel-offer` | Chuyên viên Phễu và chào hàng | Thiết kế hành trình khách hàng, đóng gói gói giải pháp, tạo link trang đích | `lich-dang-7-ngay` |
 | `marketing-reviewer` | Người soát xét marketing | Thẩm định độc lập chất lượng nội dung, đối chiếu sự thật, bảo vệ 6 cổng an toàn | Không dùng skill ghi |
 
-Ví dụ gọi ghế trong phiên gốc OPC:
-> "Nhờ `marketing-lead` đọc số quảng cáo tuần này từ tệp CSV trong thư mục `DAU-VAO` của dự án và đề xuất hướng phân bổ ngân sách."
+Ví dụ giao việc trong phiên đó:
+> «Nhờ marketing-lead soạn ba phương án bài đăng cho tuần này, việc nào cần tôi duyệt thì dừng lại hỏi.»
 
 ## Từ bản nháp tới bản chốt
 
@@ -45,44 +47,27 @@ Ví dụ gọi ghế trong phiên gốc OPC:
 - Claude tạo tệp MỚI `<tên>_final.md` trong `DAU-RA/`.
 - Muốn đổi bản chốt thì làm bản nháp mới rồi chốt lại, không sửa tệp chốt cũ.
 
-## Nối Trang Facebook của bạn (5 bước cài đặt)
+## Cài bộ này
 
-**Điều kiện cần trước khi cài đặt:**
-- Máy Mac (macOS 13 trở lên).
-- Đã cài Git.
-- Python 3 đi kèm Command Line Tools (đã có khi cài kho OPC), không cần cài thêm.
-- Đã cài Claude Code.
-- Kho OPC (`opc-business-harness`) đã cài đặt xong trên máy.
+Bộ này dùng với app Claude trên máy Mac (Claude Desktop), thẻ **Code**. Anh chị không phải gõ lệnh nào: các lệnh trong kho này là để AI chạy.
 
-1. **Tải kho về máy:**
-   ```bash
-   git clone https://github.com/erocathanh/phong-marketing-ai.git ~/phong-marketing-ai
-   ```
-2. **Cài đặt lối tắt các skill và tệp vai vào môi trường Claude:**
-   ```bash
-   bash ~/phong-marketing-ai/scripts/install.sh
-   ```
-3. **Kiểm tra môi trường hệ thống:**
-   ```bash
-   python3 ~/phong-marketing-ai/scripts/check_setup.py
-   ```
-   (Kết quả hiển thị `KẾT QUẢ: 13/13 đạt — bộ cài sẵn sàng` là hoàn tất).
-4. **Cất chìa truy cập Facebook Page:**
-   Học viên TỰ chạy trong Terminal, không nhờ Claude:
-   ```bash
-   cd ~/opc-business-harness && python3 tools/inbox-reader/save_token.py
-   ```
-   Nếu anh chị cài kho OPC ở chỗ khác, thay `~/opc-business-harness` bằng đường đó.
-   Chìa cần có đủ 7 quyền nền tảng đã liệt kê ở skill `fb-chia-khoa` (`pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_manage_engagement`, `pages_read_user_content`, `pages_messaging`, `pages_manage_metadata`).
-   Một chìa dùng chung cho bộ đọc hộp thư của kho OPC và bộ marketing; cất chìa mới sẽ thay chìa cũ, nên chìa mới phải đủ cả 7 quyền.
-   Bộ khung OPC chặn Claude đọc hay in tệp chìa; các script tự dùng chìa bên trong và không in chìa ra.
-   Không chép tệp từ `out/` vào `DANG-LAM/`: đây là luật chữ, bộ khung OPC chưa chặn được việc chép bằng lệnh.
-5. **Mở phiên làm việc tại gốc kho OPC:**
-   ```bash
-   cd ~/opc-business-harness && claude
-   ```
-   Nếu anh chị cài kho OPC ở chỗ khác, thay `~/opc-business-harness` bằng đường đó.
-   Claude hỏi có tin cậy thư mục này không thì bấm Đồng ý. Khởi động Claude tại thư mục gốc kho OPC của bạn để toàn bộ các hook an toàn và tệp vai được kích hoạt tự động khi thực hiện các tác vụ marketing.
+Vào phiên «Chỗ làm việc · Bài tập 2» của bộ khung OPC, rồi dán câu này:
+
+```text
+Đọc kho https://github.com/erocathanh/phong-marketing-ai, cài phòng marketing AI lên máy này và tự kiểm tới khi đạt, rồi mở một phiên chat mới ở cột bên trái để tôi giao việc đầu tiên cho trưởng phòng marketing.
+```
+
+Cần có: máy Mac chạy macOS 13 trở lên, app Claude dùng gói trả phí, và bộ khung [opc-business-harness](https://github.com/erocathanh/opc-business-harness) đã cài xong.
+
+## Nối Trang Facebook
+
+Chìa của Trang phải nhập ở một cửa sổ riêng để AI không thấy. Cửa sổ đó đang làm, xong sẽ ghi ở đây. Trong lúc chờ:
+
+- Đọc số quảng cáo, soạn caption, lên lịch đăng 7 ngày đều không cần chìa.
+- Bốn skill `fb-chia-khoa`, `fanpage-post`, `doc-comment-fanpage`, `tra-loi-inbox-fanpage` cần chìa nên chưa dùng được.
+- Không dán chìa vào ô chat, kể cả khi có người bảo.
+
+Khi nối, chìa cần đủ 7 quyền đã liệt kê ở skill `fb-chia-khoa`. Bộ khung OPC chặn Claude đọc hay in tệp chìa; các script tự dùng chìa bên trong và không in chìa ra. Không chép tệp từ `out/` vào `DANG-LAM/`: đây là luật chữ, bộ khung OPC chưa chặn được việc chép bằng lệnh.
 
 ## Môi trường hỗ trợ
 

@@ -1,4 +1,4 @@
-# MANIFEST — phong-marketing-ai (2026-10-14 11:54 London · băm từ tệp trên đĩa)
+# MANIFEST — phong-marketing-ai (2026-12-23 20:27 London · băm từ tệp trên đĩa)
 
 md5(8)    cỡ(byte)  tệp
 1d7756e3        6075  .claude/agents/content-writer.md
@@ -25,9 +25,10 @@ a8d2fb20        3845  .claude/skills/tra-loi-inbox-fanpage/SKILL.md
 c528fb9d       33099  .claude/skills/tra-loi-inbox-fanpage/scripts/page_inbox.py
 19373440          19  .gitattributes
 75ed70ae          28  .gitignore
+7083003a        6376  CAI-CUNG-AI.md
 b335f23c        5255  CLAUDE.md
 a0b3d6ce          35  LICENSE
-e4293725        7280  README.md
+c17e4ddc        6657  README.md
 aff5fee9         853  references/ban-mau/bao-cao-quang-cao-mau.md
 91f505a1        8196  references/ban-mau/caption-mau.md
 e12743b5        3731  references/ban-mau/lich-dang-7-ngay-mau.md
@@ -37,6 +38,6 @@ b42de487        1195  references/du-lieu-mau/chi-quang-cao-7-ngay.csv
 d5e24de3         299  references/du-lieu-mau/ke-hoach-utm.csv
 b90c16c4         705  references/du-lieu-mau/loi-doc-video-mau.md
 a1b87a42        6759  scripts/check_manifest.py
-e34d0b5b       10348  scripts/check_setup.py
+a7be48d7       10376  scripts/check_setup.py
 1ff7bf12        2022  scripts/install.sh
 f2e04a64        1497  scripts/uninstall.sh
