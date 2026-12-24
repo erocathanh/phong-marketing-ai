@@ -56,7 +56,7 @@ Phiên đang mở chưa thấy 8 ghế và 7 skill vừa cài, nên việc thậ
 1. Chạy `pwd; ls`: phiên phải đứng ở thư mục bộ khung, có `CLAUDE-MASTER/` và `CAC-DU-AN/`. Đọc `CLAUDE-MASTER/BO-NHO.md` ở đó để biết người học bán gì, cho người nào, xưng hô ra sao; không hỏi lại điều đã có.
 2. Chạy lại `python3 ~/phong-marketing-ai/scripts/check_setup.py`, đưa người học dòng `KẾT QUẢ`.
 3. Kê 8 ghế và 7 skill mà phiên này thấy, mỗi thứ một dòng ngắn: tên và việc làm được. Thiếu tên nào thì nói tên đó, rồi làm lại Bước 5.
-4. Nhắc người học chụp màn hình đoạn này: trang nộp bài cần ảnh dòng `KẾT QUẢ` và ảnh danh sách ghế, skill.
+4. Nhắc người học chụp đoạn này: trang nộp bài cần ảnh dòng `KẾT QUẢ` và ảnh danh sách ghế, skill. Cách chụp: bấm Command, Shift và số 4, kéo khung quanh đoạn cần chụp, chừa tên khách ra ngoài; ảnh tự lưu ra màn hình nền.
 
 ## Bước 7. Một việc thật cho trưởng phòng marketing
 
@@ -70,6 +70,6 @@ Phiên đang mở chưa thấy 8 ghế và 7 skill vừa cài, nên việc thậ
 
 ## Bước 8. Tệp nộp bài
 
-1. Ghi `CAC-DU-AN/DU-AN-01/DANG-LAM/phong-marketing-ai_<tên gọi tắt>.md`, tên không dấu, ví dụ `phong-marketing-ai_Hoa.md`. Tệp có năm dòng: ngày cài, dòng `KẾT QUẢ`, số ghế và số skill, việc đã giao, câu chê và phần đã sửa. Bỏ tên và số điện thoại của khách. Đã có tệp cùng tên thì giữ nguyên tệp cũ, ghi tệp mới vào thư mục `nop-lan-02` cạnh đó.
+1. Ghi `CAC-DU-AN/DU-AN-01/DANG-LAM/phong-marketing-ai_<tên gọi tắt>.md`, tên không dấu, ví dụ `phong-marketing-ai_Hoa.md`. Chưa biết tên gọi tắt thì hỏi, không tự đặt, không lấy tên tác giả kho hay tên máy. Tệp có năm dòng: ngày cài, dòng `KẾT QUẢ`, số ghế và số skill, việc đã giao, câu chê và phần đã sửa. Bỏ tên và số điện thoại của khách. Đã có tệp cùng tên thì giữ nguyên tệp cũ, ghi tệp mới vào thư mục `nop-lan-02` cạnh đó.
 2. In đường dẫn đầy đủ, rồi chạy `open -R "<đường dẫn tệp>"` để cửa sổ Finder hiện đúng tệp đó.
 3. Học viên khoá nộp tệp và hai ảnh ở https://nop-bai.aiboss.vn/nop/opc-bt/3 (trang mở ra ghi «Bài tập 4»).
